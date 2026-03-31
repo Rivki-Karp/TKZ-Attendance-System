@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /c/Users/user1/Documents/תכנות/TKZ/frontend/src -type f \\\\\\(-name *.tsx -o -name *.ts -o -name *.jsx -o -name *.js -o -name *.json \\\\\\))",
+      "Bash(grep -E '\\\\.\\(config|json|tsx|ts|jsx|js\\)$|tsconfig|vite')",
+      "Bash(npm uninstall:*)"
+    ]
+  }
+}

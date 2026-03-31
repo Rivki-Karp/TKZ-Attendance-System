@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <circle cx="50" cy="50" r="45" fill="#1e40af" stroke="#93c5fd" stroke-width="4"/>
+  <circle cx="50" cy="50" r="3" fill="white"/>
+  <!-- Hour markers -->
+  <line x1="50" y1="12" x2="50" y2="20" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <line x1="50" y1="80" x2="50" y2="88" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <line x1="12" y1="50" x2="20" y2="50" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <line x1="80" y1="50" x2="88" y2="50" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <!-- Hour hand (pointing to ~10) -->
+  <line x1="50" y1="50" x2="32" y2="28" stroke="white" stroke-width="4" stroke-linecap="round"/>
+  <!-- Minute hand (pointing to ~12) -->
+  <line x1="50" y1="50" x2="50" y2="18" stroke="#93c5fd" stroke-width="3" stroke-linecap="round"/>
+</svg>

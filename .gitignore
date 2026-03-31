@@ -1,0 +1,57 @@
+# ==========================================
+# TKZ Project - Root GitIgnore
+# ==========================================
+
+# --- OS Metadata ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Frontend (React / Vite / Node) ---
+node_modules/
+dist/
+dist-ssr/
+*.local
+.eslintcache
+.stylelintcache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# --- Backend (.NET / C#) ---
+[Bb]in/
+[Oo]bj/
+out/
+appsettings.Development.json
+appsettings.Local.json
+
+# --- User-specific files (Visual Studio / VS Code) ---
+.vs/
+.vscode/
+*.user
+*.userosscache
+*.sln.docstates
+.idea/
+*.suo
+*.userprefs
+
+# --- Databases & Local Storage ---
+*.db
+*.db-journal
+*.sqlite
+log/
+logs/
+temp/
+
+# --- Environment Variables (CRITICAL for Security) ---
+.env
+.env.development.local
+.env.test.local
+.env.production.local
+.env.local
+
+# --- Publishing ---
+publish/
+*.azurepubxml
+*.pubxml
